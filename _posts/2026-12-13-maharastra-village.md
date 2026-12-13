@@ -12,3 +12,5 @@ In Sawargaon Ghule located on a plateau, water rushes off the sides making summe
 
 In Nimon, the villagers have started working together, abandoning old superstitions and working hard to capture rainwater. After building a fourth well to the existing three, and biulding a reservoir holding 1.3 crore liters of water, the villagers found no difficulty in the dry season and the recent drought. Combined efforts like these continue to inspire more of us to work instead of wait. Their work shows that when we come together, we can truly achieve anything. Remember, nature creates problems, but also provides their solutions.
 _____________________________________________________________________________________________________________________________________________________________________________
+
+_based on an article from 'Times of India (Delhi edition) on 3rd December 2026_

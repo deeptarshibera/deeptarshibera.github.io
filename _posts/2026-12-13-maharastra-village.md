@@ -3,9 +3,6 @@ layout: post
 title: "How 3 Villages from Maharashtra battled a Mega-Drought"
 date: 2026-12-13
 ---
-                                                         **3 Villages vs the Maha-Droght of Maharashtra**
-                                                         _________________________________________________
-                                                         _________________________________________________
                                                          
 Battling climate change doesn't always require lakhs and thousands of rupees. Sometimes it begins with one small step, practiced over generations, to make a large impact. Agran Dhulgaon, Sawargaon Ghule , And Nimon, as they battles the droght day after day with help primarily from its residents. Agran Dhulgaon, recognised or its military connection, now boasts 43,720 tress across 143 species, all thanks to its retired army personnel. Before the plantation effort, summer used to be a major problem. But now crops are thriving, freshwater is abundant and the Agrani river is clean and healthy. Banning sand farming, and planting bamboo along the banks of the Agrani helped the village have water even during the recent drought.
 

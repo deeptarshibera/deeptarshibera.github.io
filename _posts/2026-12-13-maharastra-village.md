@@ -11,6 +11,7 @@ Battling climate change doesn't always require lakhs and thousands of rupees. So
 In Sawargaon Ghule located on a plateau, water rushes off the sides making summer dry and hot, and making water scarcity a major and common problem. That is until 3 years ago. Namdev Ghule proposed to build a percolation tank. People expected nothing but freshwater out of it. After 3 years of voluntary hard work, Sawargaon Ghule no longer needs water tankers in the dry season. After adding measures to allow equal water supply to all, the village is ready to battle water scarcity. 
 
 In Nimon, the villagers have started working together, abandoning old superstitions and working hard to capture rainwater. After building a fourth well to the existing three, and biulding a reservoir holding 1.3 crore liters of water, the villagers found no difficulty in the dry season and the recent drought. Combined efforts like these continue to inspire more of us to work instead of wait. Their work shows that when we come together, we can truly achieve anything. Remember, nature creates problems, but also provides their solutions.
+
 _____________________________________________________________________________________________________________________________________________________________________________
 
 _based on an article from 'Times of India (Delhi edition) on 3rd December 2026_

@@ -6,7 +6,7 @@ date: 2026-12-13
                                                          **3 Villages vs the Maha-Droght of Maharashtra**
                                                          _________________________________________________
                                                          _________________________________________________
-Battling climate change doesn't always require lakhs and thousands of rupees. Sometimes it begins with one small step, practiced over generations, to make a large impact.\
+Battling climate change doesn't always require lakhs and thousands of rupees. Sometimes it begins with one small step, practiced over generations, to make a large impact.
 
 Agran Dhulgaon, Sawargaon Ghule , And Nimon, as they battles the droght day after day with help primarily from its residents. Agran Dhulgaon, recognised or its military connection,
 
